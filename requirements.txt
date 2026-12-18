@@ -17,7 +17,7 @@ typed-ast==1.4.1
 urllib3==1.25.7
 wrapt==1.11.2
 whitenoise==5.0.1
-python_dotenv==0.13.0
+python_dotenv==1.2.2
 django_heroku==0.3.1
 psycopg2==2.8.5
 
